@@ -1,0 +1,24 @@
+# Python / Django
+venv/
+env/
+__pycache__/
+*.pyc
+*.sqlite3
+*.log
+*.env
+.env
+
+# Django migrations cache
+*/migrations/__pycache__/
+
+# React / Node
+TO_DO_LIST/node_modules/
+TO_DO_LIST/to_do_list/node_modules/
+TO_DO_LIST/build/
+TO_DO_LIST/.env
+TO_DO_LIST/.env.local
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
